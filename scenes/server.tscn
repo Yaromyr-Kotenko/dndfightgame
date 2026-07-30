@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dyk8s2vbo2808"]
+
+[ext_resource type="Script" uid="uid://bf377i3ora2m3" path="res://scripts/server.gd" id="1_h8t3n"]
+[ext_resource type="Script" uid="uid://b6b4ucp2bnue6" path="res://addons/nodewebsockets/websocket_server.gd" id="2_imety"]
+[ext_resource type="PackedScene" uid="uid://bek03wu8ejfsm" path="res://scenes/client.tscn" id="3_imety"]
+
+[node name="Server" type="Control" unique_id=1575099344]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_h8t3n")
+
+[node name="servernode" type="Node" parent="." unique_id=2596364]
+script = ExtResource("2_imety")
+server_port = 8080
+
+[node name="Client" parent="." unique_id=2000226332 instance=ExtResource("3_imety")]
+layout_mode = 1
+
+[node name="Client" parent="Client" unique_id=1238051171 instance=ExtResource("3_imety")]
+layout_mode = 1
+
+[node name="Client" parent="Client/Client" unique_id=384627649 instance=ExtResource("3_imety")]
+layout_mode = 1
+
+[connection signal="client_connected" from="servernode" to="servernode" method="_on_client_connected"]

@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://b5es6r8t77wpi"]
+
+[ext_resource type="Script" uid="uid://msxlhtkaq17n" path="res://scripts/data/dice_data.gd" id="1_cbaxd"]
+[ext_resource type="Script" uid="uid://x047hss6gsvx" path="res://scripts/data/card_data.gd" id="2_w8aoh"]
+
+[sub_resource type="Resource" id="Resource_oko08"]
+script = ExtResource("1_cbaxd")
+min_value = 1
+max_value = 5
+metadata/_custom_type_script = "uid://msxlhtkaq17n"
+
+[sub_resource type="Resource" id="Resource_8tkmv"]
+script = ExtResource("1_cbaxd")
+min_value = 1
+max_value = 5
+type = 3
+metadata/_custom_type_script = "uid://msxlhtkaq17n"
+
+[sub_resource type="Resource" id="Resource_ijc1s"]
+script = ExtResource("1_cbaxd")
+min_value = 2
+max_value = 6
+type = 4
+metadata/_custom_type_script = "uid://msxlhtkaq17n"
+
+[resource]
+script = ExtResource("2_w8aoh")
+id = "1"
+card_name = "test1"
+description = "456"
+cost = 1
+dice = Array[ExtResource("1_cbaxd")]([SubResource("Resource_oko08"), SubResource("Resource_8tkmv"), SubResource("Resource_ijc1s")])
+metadata/_custom_type_script = "uid://x047hss6gsvx"

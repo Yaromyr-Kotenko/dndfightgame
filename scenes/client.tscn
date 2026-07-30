@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bek03wu8ejfsm"]
+
+[ext_resource type="Script" uid="uid://l6ag6oc4vvcb" path="res://scripts/client.gd" id="1_vsqxe"]
+[ext_resource type="Script" uid="uid://bvdvp7ltga37j" path="res://addons/nodewebsockets/websocket_client.gd" id="2_1drpi"]
+
+[node name="Client" type="Control" unique_id=2000226332]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vsqxe")
+url_server = "ws://127.0.0.1:8080"
+
+[node name="client" type="Node" parent="." unique_id=1546524223]
+script = ExtResource("2_1drpi")
+url_server = "ws://127.0.0.1:8080"
