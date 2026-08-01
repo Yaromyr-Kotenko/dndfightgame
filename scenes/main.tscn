@@ -1,8 +1,95 @@
 [gd_scene format=3 uid="uid://cafo11jblajgm"]
 
-[ext_resource type="Script" uid="uid://bfqv088jqldye" path="res://scenes/testbattle.gd" id="1_0wfyh"]
-[ext_resource type="Resource" uid="uid://bdjjxhmn2rp68" path="res://resources/characters/character_test_1.tres" id="2_sugp2"]
+[ext_resource type="Script" uid="uid://cglw61146mos7" path="res://scripts/data/battle/battle_controller.gd" id="1_o5qli"]
+[ext_resource type="Resource" uid="uid://ciwxcbl5nh17n" path="res://resources/encounters/encounter1.tres" id="2_0wfyh"]
 
-[node name="Testbattle" type="Node2D" unique_id=879044688]
-script = ExtResource("1_0wfyh")
-character = ExtResource("2_sugp2")
+[node name="BattleScreen" type="Control" unique_id=966056568]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o5qli")
+encounter = ExtResource("2_0wfyh")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1319131549]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.055, 0.071, 0.11, 1)
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=465091918]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="Layout" type="VBoxContainer" parent="Margin" unique_id=1290497969]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Margin/Layout" unique_id=549959859]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94, 0.82, 0.55, 1)
+theme_override_font_sizes/font_size = 32
+text = "D&D Card Clash"
+
+[node name="RoundLabel" type="Label" parent="Margin/Layout" unique_id=1183887792]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+
+[node name="RosterLabel" type="Label" parent="Margin/Layout" unique_id=972141225]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+
+[node name="LogTitle" type="Label" parent="Margin/Layout" unique_id=1157586772]
+layout_mode = 2
+text = "Battle log"
+
+[node name="LogBox" type="RichTextLabel" parent="Margin/Layout" unique_id=644835000]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 180)
+layout_mode = 2
+
+[node name="HandTitle" type="Label" parent="Margin/Layout" unique_id=1178029461]
+layout_mode = 2
+text = "Your hand"
+
+[node name="CardsBox" type="Control" parent="Margin/Layout" unique_id=485176667]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 132)
+clip_contents = true
+layout_mode = 2
+
+[node name="Buttons" type="HBoxContainer" parent="Margin/Layout" unique_id=473502127]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ResolveButton" type="Button" parent="Margin/Layout/Buttons" unique_id=1908904327]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 48)
+layout_mode = 2
+text = "Resolve round"
+
+[node name="RestartButton" type="Button" parent="Margin/Layout/Buttons" unique_id=1296682604]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 48)
+layout_mode = 2
+text = "Restart encounter"

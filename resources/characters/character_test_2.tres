@@ -1,7 +1,11 @@
 [gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://c466h7iv6s2hc"]
 
 [ext_resource type="Script" uid="uid://pky7sl10nd4q" path="res://scripts/data/character_data.gd" id="1_inddx"]
+[ext_resource type="Resource" uid="uid://chuwjsjjj5js7" path="res://resources/decks/deck1.tres" id="1_qbijm"]
 
 [resource]
 script = ExtResource("1_inddx")
+character_name = "111"
+team = 0
+deck = ExtResource("1_qbijm")
 metadata/_custom_type_script = "uid://pky7sl10nd4q"

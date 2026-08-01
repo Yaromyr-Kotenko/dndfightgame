@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Новый игровой проект"
+config/name="DND"
 run/main_scene="uid://cafo11jblajgm"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
