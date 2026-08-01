@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DeckData" format=3 uid="uid://chuwjsjjj5js7"]
+
+[ext_resource type="Script" uid="uid://x047hss6gsvx" path="res://scripts/data/card_data.gd" id="1_p5aqx"]
+[ext_resource type="Script" uid="uid://d3sp3d6m04fy" path="res://scripts/data/deck_data.gd" id="2_06adq"]
+[ext_resource type="Resource" uid="uid://dpo2ljg42edxu" path="res://resources/cards/sword_attack.tres" id="2_s0ati"]
+[ext_resource type="Resource" uid="uid://cwpf8ft6r1fto" path="res://resources/cards/bash.tres" id="3_s0ati"]
+
+[resource]
+script = ExtResource("2_06adq")
+cards = Array[ExtResource("1_p5aqx")]([ExtResource("2_s0ati"), ExtResource("2_s0ati"), ExtResource("2_s0ati"), ExtResource("3_s0ati")])
+metadata/_custom_type_script = "uid://d3sp3d6m04fy"

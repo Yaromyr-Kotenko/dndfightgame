@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://cwpf8ft6r1fto"]
+
+[ext_resource type="Script" uid="uid://msxlhtkaq17n" path="res://scripts/data/dice_data.gd" id="1_l63yk"]
+[ext_resource type="Script" uid="uid://x047hss6gsvx" path="res://scripts/data/card_data.gd" id="2_c68xe"]
+
+[sub_resource type="Resource" id="Resource_pmqor"]
+script = ExtResource("1_l63yk")
+max_value = 3
+type = 1
+metadata/_custom_type_script = "uid://msxlhtkaq17n"
+
+[sub_resource type="Resource" id="Resource_1tgcc"]
+script = ExtResource("1_l63yk")
+min_value = 2
+max_value = 3
+type = 1
+metadata/_custom_type_script = "uid://msxlhtkaq17n"
+
+[resource]
+script = ExtResource("2_c68xe")
+cost = 2
+dice = Array[ExtResource("1_l63yk")]([SubResource("Resource_pmqor"), SubResource("Resource_1tgcc")])
+metadata/_custom_type_script = "uid://x047hss6gsvx"

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bjlge57reqxgi"]
+
+[sub_resource type="GDScript" id="GDScript_llq5x"]
+script/source = "extends Button
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="CardView" type="Button" unique_id=1744108163]
+custom_minimum_size = Vector2(150, 132)
+theme_override_colors/font_color = Color(0.95, 0.92, 0.82, 1)
+theme_override_colors/font_hover_color = Color(1, 0.85, 0.45, 1)
+theme_override_colors/font_disabled_color = Color(0.45, 0.45, 0.45, 1)
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 2
+script = SubResource("GDScript_llq5x")

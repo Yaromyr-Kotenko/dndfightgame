@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://dpo2ljg42edxu"]
+
+[ext_resource type="Script" uid="uid://msxlhtkaq17n" path="res://scripts/data/dice_data.gd" id="1_wf8d8"]
+[ext_resource type="Script" uid="uid://x047hss6gsvx" path="res://scripts/data/card_data.gd" id="2_6kbef"]
+
+[sub_resource type="Resource" id="Resource_cwl7u"]
+script = ExtResource("1_wf8d8")
+max_value = 6
+metadata/_custom_type_script = "uid://msxlhtkaq17n"
+
+[sub_resource type="Resource" id="Resource_yl14v"]
+script = ExtResource("1_wf8d8")
+max_value = 6
+type = 3
+metadata/_custom_type_script = "uid://msxlhtkaq17n"
+
+[resource]
+script = ExtResource("2_6kbef")
+id = "11"
+card_name = "Sword attack"
+dice = Array[ExtResource("1_wf8d8")]([SubResource("Resource_cwl7u"), SubResource("Resource_yl14v")])
+metadata/_custom_type_script = "uid://x047hss6gsvx"

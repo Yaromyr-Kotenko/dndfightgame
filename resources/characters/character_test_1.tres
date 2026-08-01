@@ -1,19 +1,12 @@
 [gd_resource type="Resource" script_class="CharacterData" format=3 uid="uid://bdjjxhmn2rp68"]
 
-[ext_resource type="Script" uid="uid://x047hss6gsvx" path="res://scripts/data/card_data.gd" id="1_ignqi"]
+[ext_resource type="Resource" uid="uid://chuwjsjjj5js7" path="res://resources/decks/deck1.tres" id="1_buv4v"]
 [ext_resource type="Script" uid="uid://pky7sl10nd4q" path="res://scripts/data/character_data.gd" id="1_siad3"]
-[ext_resource type="Resource" uid="uid://b5es6r8t77wpi" path="res://resources/cards/1.tres" id="2_6sn2k"]
-[ext_resource type="Script" uid="uid://d3sp3d6m04fy" path="res://scripts/data/deck_data.gd" id="3_a8ek8"]
-
-[sub_resource type="Resource" id="Resource_qbijm"]
-script = ExtResource("3_a8ek8")
-cards = Array[ExtResource("1_ignqi")]([ExtResource("2_6sn2k"), ExtResource("2_6sn2k"), ExtResource("2_6sn2k"), ExtResource("2_6sn2k"), ExtResource("2_6sn2k"), ExtResource("2_6sn2k"), ExtResource("2_6sn2k"), ExtResource("2_6sn2k"), ExtResource("2_6sn2k")])
-metadata/_custom_type_script = "uid://d3sp3d6m04fy"
 
 [resource]
 script = ExtResource("1_siad3")
 max_hp = 20
 max_stagger = 15
-speed_dice = 2
-deck = SubResource("Resource_qbijm")
+team = 1
+deck = ExtResource("1_buv4v")
 metadata/_custom_type_script = "uid://pky7sl10nd4q"
